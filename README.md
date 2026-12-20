@@ -1,6 +1,7 @@
 <p align="center">
   <a href="#-home-assistant"><img src="https://img.shields.io/badge/Home%20Assistant-4-41BDF5?style=flat-square&logo=homeassistant&logoColor=white&labelColor=0B0D12" alt="Home Assistant"></a>
   <a href="#-stremio"><img src="https://img.shields.io/badge/Stremio-3-7B5CD6?style=flat-square&logo=stremio&logoColor=white&labelColor=0B0D12" alt="Stremio"></a>
+  <a href="#-caddy"><img src="https://img.shields.io/badge/Caddy-2-1F88C0?style=flat-square&logo=caddy&logoColor=white&labelColor=0B0D12" alt="Caddy"></a>
   <a href="#-apps"><img src="https://img.shields.io/badge/Apps-2-3DDC84?style=flat-square&logo=android&logoColor=white&labelColor=0B0D12" alt="Apps"></a>
 </p>
 
@@ -28,6 +29,14 @@
 
 **[movy-stremio](https://github.com/skibuddy67/movy-stremio)** — Adds movies and series from movy.sx to Stremio.
 <br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Stremio](https://img.shields.io/badge/Stremio-7B5CD6?style=flat-square&logo=stremio&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![reverse engineered](https://img.shields.io/badge/reverse%20engineered-2EA043?style=flat-square&logo=wireshark&logoColor=white)
+
+## 🌐 Caddy
+
+**[caddy-visualizer](https://github.com/skibuddy67/caddy-visualizer)** — Web UI for a Caddy server in Docker: edit the Caddyfile, add reverse proxies, and see sites, metrics and logs.
+<br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white) ![fork](https://img.shields.io/badge/fork-6E7681?style=flat-square&logo=git&logoColor=white)
+
+**[caddy-cloudflare](https://github.com/skibuddy67/caddy-cloudflare)** — Caddy with the caddy-dns/cloudflare plugin, packaged as an arm64 image for Raspberry Pi.
+<br>![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
 ## 📱 Apps
 
